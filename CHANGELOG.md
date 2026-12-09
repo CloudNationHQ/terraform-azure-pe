@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.0](https://github.com/CloudNationHQ/terraform-azure-pe/compare/v3.1.0...v3.2.0) (2026-12-09)
+
+
+### Features
+
+* add ip_version_type to private endpoints ([#82](https://github.com/CloudNationHQ/terraform-azure-pe/issues/82)) ([a97eb65](https://github.com/CloudNationHQ/terraform-azure-pe/commit/a97eb65ddbaa2eaa08ffbd62f051610e1339c115))
+
 ## [3.1.0](https://github.com/CloudNationHQ/terraform-azure-pe/compare/v3.0.0...v3.1.0) (2026-11-03)
 
 
